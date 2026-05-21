@@ -21,3 +21,12 @@ O coeficiente associado à variável `distancia` representa o \(\beta\), ou seja
 O valor de `R-squared`, ou \(R^2\), foi igual a aproximadamente 0,997. Isso indica que cerca de 99,7% da variação observada no tempo de entrega é explicada pela distância percorrida.
 
 Em uma regressão linear simples, com apenas uma variável explicativa e com intercepto, o \(R^2\) também corresponde ao quadrado da correlação de Pearson entre \(X\) e \(Y\).
+
+# Resumo dos principais resultados
+ ----------------------------------------
+R-quadrado: 0.9972
+Intercepto / Alfa: 7.7367
+Coeficiente da distância / Beta: 1.9290
+
+Equação estimada:
+tempo_estimado = 7.7367 + 1.9290 * distancia
